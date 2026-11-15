@@ -1,7 +1,7 @@
 DBOG-MAJ
-version=1.6.2.0
+version=1.6.3.0
 exe=MacroRoblox.exe
-sha256=A770C5556E84D2D6E5E47C1908F79116960BFCC7859B9C5F35B941E96EA7EA6C
-notes=Physical / Agility : les lettres sont rangées dans la macro, elles marchent même si le dossier « modeles » manque | Physical / Agility: the letters are built into the macro, they work even if the modeles folder is missing
-date=2026-11-12 18:09
-sig=jfSXtCE76/j0+C21ai4GX+6VKH1fiy90LYWiUbvtw6YP7cHpQqZecFZ55EnR4Itqcqf3wmYcWCmvcU8ZWfKqth9wxojAxCC2UsyzOoNmZsfKzhuJHk1uo2WsuklIz4OGodfQ0NSd2NBy32OJW9Del8mMNlx0pF6a5y0ocPmZS8E=
+sha256=73AC486BE680E424987A756537584F2813D06BA63916BF1A671D1348D8A7AB6B
+notes=Touche « - » du pavé numérique : coupe / remet les touches de la macro (ton pavé remarche normalement sans fermer la macro) | Numpad « - » key: turns the macro keys off / on (your numpad works normally without closing the macro)
+date=2026-11-15 19:53
+sig=vQA5K0Cw825afvPLM09Q0dFWtBPRefa+na6joHKDITvUAKltVoZEtCDUEEuwOoRY9F74DAtWlY3i+GifGooPcqY0qQLET0jh73NSL9MgPOB+oFbdaU6bcNbKkxV50iT607LXj1hUVOCZUZd6gutmOIWG8GLTTE+p32JoAQJz/pc=
