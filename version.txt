@@ -1,7 +1,7 @@
 DBOG-MAJ
-version=1.6.3.0
+version=1.7.4.0
 exe=MacroRoblox.exe
-sha256=73AC486BE680E424987A756537584F2813D06BA63916BF1A671D1348D8A7AB6B
-notes=Touche « - » du pavé numérique : coupe / remet les touches de la macro (ton pavé remarche normalement sans fermer la macro) | Numpad « - » key: turns the macro keys off / on (your numpad works normally without closing the macro)
-date=2026-11-15 19:53
-sig=vQA5K0Cw825afvPLM09Q0dFWtBPRefa+na6joHKDITvUAKltVoZEtCDUEEuwOoRY9F74DAtWlY3i+GifGooPcqY0qQLET0jh73NSL9MgPOB+oFbdaU6bcNbKkxV50iT607LXj1hUVOCZUZd6gutmOIWG8GLTTE+p32JoAQJz/pc=
+sha256=D434FC2EF0500655DEE0AE07302B963362FE5CC3BB1C0A37E975B8B776171E0A
+notes=Choix de l'écran : écran 1, écran 2 ou automatique (bouton « Écran · zones ») | Farm Transmission (modes T et RW) + 20/20 mieux lu | Choose your screen: 1, 2 or automatic (screen button at the top) | Transmission farm (T and RW modes) + better 20/20 reading
+date=2026-12-31 15:34
+sig=k8JKLDo8RUNtaOKcqqZmkp4m78Rf4V/bPaZ8u8D1M/6bqW8yVJdM/Cx1LItXsTg+Fgz+6KtqIcVNbO7EZoyEQl5xJ+fb3rMEaGcj1DZEuAfiweRF+HSnRLn2oG95rPxoOxZzUOwg1BFjMx1dotQsSCzsGccVJyIVCylzm4IHRpw=
